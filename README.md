@@ -214,6 +214,45 @@ Each registration belongs to an event through an `event_id` relationship. Regist
 
 [GitHub — GATHER](https://github.com/Hideash/GATHER)
 
+## Assessment Level Reached
+
+**Implemented:** Level 1, Level 2, and Level 3 application features.
+
+The application includes event registration, QR ticket generation, staff check-in, event management, waitlist handling, dashboard analytics, CSV export, secure ticket codes, rate limiting, email notifications, role-based access, and audit logging.
+
+**Remaining:** Production deployment and HTTPS verification have not been completed. The application can currently be run locally using the setup instructions below.
+
+## Acceptance Checklist
+
+### Level 1 – Core Features
+- [x] Public event listing and event details
+- [x] Attendee registration
+- [x] QR ticket generation and ticket lookup
+- [x] Staff login
+- [x] QR-based check-in
+- [x] Attendee list and registration management
+
+### Level 2 – Extended Features
+- [x] Event creation and management
+- [x] Waitlist handling and automatic promotion
+- [x] Registration cancellation
+- [x] Dashboard and registration analytics
+- [x] CSV attendee export
+- [x] Undo check-in functionality
+
+### Level 3 – Advanced Features
+- [x] Camera-based QR scanning
+- [x] Protection against concurrent check-ins
+- [x] Secure QR ticket codes
+- [x] Rate limiting
+- [x] Email notifications
+- [x] Role-based access control
+- [x] Audit logging
+- [ ] Production deployment with HTTPS
+- [ ] Remote-device camera verification through deployed HTTPS
+
+**Note:** Checkmarks indicate implemented and locally tested application features. Deployment-related requirements remain incomplete.
+
 ---
 
 **GATHER — Event Registration and QR Check-in System**  
